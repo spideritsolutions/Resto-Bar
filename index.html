@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Flutter & Buzz — Premium Coffee & Brunch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Flutter <span>&</span> Buzz</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#specials">Specials</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#location">Find Us</a></li>
+      <li><a href="#reservation" class="nav-reserve">Reserve Table</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+      <button class="cart-icon" onclick="toggleCart()" title="Cart">
+        🛒<span class="cart-dot" id="cartDot">0</span>
+      </button>
+      <button class="ham" id="hamBtn">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg">
+    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1800&q=85&auto=format&fit=crop" alt="Coffee shop interior" loading="eager"/>
+  </div>
+  <div class="hero-gradient"></div>
+  <div class="hero-content">
+    <div class="hero-pill"><span class="dot"></span>Open Every Morning at 08:00</div>
+    <h1 class="hero-h1">Bold Coffee.<br><em>Heartwarming</em><br>Connections.</h1>
+    <p class="hero-p">Nestled in the heart of Genoa's mountain town — where every cup feels like coming home. Purity Coffee, lovingly brewed, every morning.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-a">Explore Menu</a>
+      <a href="#reservation" class="btn-b">Book a Table</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><strong>08:00</strong><small>Opens Daily</small></div>
+    <div class="hero-stat"><strong>150+</strong><small>Event Guests</small></div>
+    <div class="hero-stat"><strong>5★</strong><small>Google Rated</small></div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marqueeTrack">
+    <div class="marquee-item">Purity Coffee Brewed Fresh Daily</div>
+    <div class="marquee-item">Bee Hive Waffles</div>
+    <div class="marquee-item">Gourmet Sandwiches</div>
+    <div class="marquee-item">Craft Cocktails & Mimosas</div>
+    <div class="marquee-item">Charcuterie Boards</div>
+    <div class="marquee-item">Event Venue — Genoa Backyard</div>
+    <div class="marquee-item">Avocado Toast Done Right</div>
+    <div class="marquee-item">Purity Coffee Brewed Fresh Daily</div>
+    <div class="marquee-item">Bee Hive Waffles</div>
+    <div class="marquee-item">Gourmet Sandwiches</div>
+    <div class="marquee-item">Craft Cocktails & Mimosas</div>
+    <div class="marquee-item">Charcuterie Boards</div>
+    <div class="marquee-item">Event Venue — Genoa Backyard</div>
+    <div class="marquee-item">Avocado Toast Done Right</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container-lg">
+    <div class="about-grid">
+      <div class="about-imgs reveal">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80&auto=format&fit=crop" alt="Coffee being poured" loading="lazy"/>
+        </div>
+        <div class="about-img-thumb">
+          <img src="https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/Beige-Minimalist-Line-Butterfly-Icon-Business-Event-Logo-5.png?resize=300%2C300&ssl=1" alt="Cozy cafe interior" loading="lazy"/>
+        </div>
+        <div class="about-badge"><strong>12+</strong><span>Years of<br>Love</span></div>
+      </div>
+      <div class="about-text reveal reveal-d1">
+        <div class="tag">Our Story</div>
+        <h2 class="sec-title">We Want Everyone<br>to Feel Like <em>Family.</em></h2>
+        <p class="sec-sub" style="max-width:100%;margin-bottom:1.25rem;">At Flutter & Buzz, whether you're a local or a visitor, you're welcomed by the aroma of coffee, laughter, and love. We proudly brew <strong>Purity Coffee</strong> — sourced from sustainably grown organic farms across Central and South America, roasted in the USA.</p>
+        <p class="sec-sub" style="max-width:100%;">Every batch is tested for quality, free from mold and toxins, and rich in antioxidants — giving you a clean, flavorful cup that supports focus, energy, and overall wellness.</p>
+        <div class="about-feats">
+          <div class="about-feat">
+            <div class="feat-icon">🌿</div>
+            <div class="feat-text"><strong>Organic & Sustainable</strong><span>Sourced from certified organic farms in Central & South America</span></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🧪</div>
+            <div class="feat-text"><strong>Toxin-Free Tested</strong><span>Every batch tested for mold, mycotoxins & contaminants</span></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🏡</div>
+            <div class="feat-text"><strong>Community First</strong><span>A gathering place for locals, travelers & mountain adventurers</span></div>
+          </div>
+        </div>
+        <a href="#menu" class="btn-a" style="margin-top:1.5rem;">See Full Menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section alt" id="menu">
+  <div class="container-lg">
+    <div class="section-head reveal">
+      <div class="tag">Our Menu</div>
+      <h2 class="sec-title">Crafted to <em>Delight</em></h2>
+      <p class="sec-sub">From balsamic-drizzled avocado toast to our signature bee hive waffle — every plate and cup tells a story.</p>
+    </div>
+    <div class="menu-cats reveal" id="menuCats"></div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- SPECIALS -->
+<section class="section" id="specials">
+  <div class="container-lg">
+    <div class="section-head reveal">
+      <div class="tag">Chef's Picks</div>
+      <h2 class="sec-title">Today's <em>Specials</em></h2>
+      <p class="sec-sub">Our team's hand-picked favourites — crafted with seasonal ingredients and extra love.</p>
+    </div>
+    <div class="specials-grid" id="specialsGrid"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section alt" id="gallery">
+  <div class="container-lg">
+    <div class="section-head reveal">
+      <div class="tag">Gallery</div>
+      <h2 class="sec-title">A Peek Inside <em>Our Hive</em></h2>
+      <p class="sec-sub">Moments from our kitchen, our patio, and the beautiful community we serve.</p>
+    </div>
+    <div class="gal-filters reveal" id="galFilters"></div>
+    <div class="gal-grid" id="galGrid"></div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-band">
+  <div class="cta-band-bg">
+    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1800&q=80&auto=format&fit=crop" alt="Coffee bar" loading="lazy"/>
+  </div>
+  <div class="cta-band-overlay"></div>
+  <div class="container-lg cta-band-content">
+    <div class="tag">Genoa Backyard</div>
+    <h2>Your Perfect Event <em>Awaits</em></h2>
+    <p>Intimate weddings, baby showers, birthdays & corporate gatherings. Outdoor capacity for 150 guests.</p>
+    <a href="mailto:genoabackyard@gmail.com" class="btn-a">Book Your Event</a>
+  </div>
+</div>
+
+<!-- EVENTS -->
+<section class="section" id="events">
+  <div class="container-lg">
+    <div class="section-head reveal">
+      <div class="tag">What's On</div>
+      <h2 class="sec-title">Upcoming <em>Events</em></h2>
+    </div>
+    <div class="events-layout">
+      <div id="eventsList" class="reveal"></div>
+      <div class="reveal reveal-d1">
+        <div class="venue-img">
+          <img src="https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/12/Molly-Noah-Alley-Rose-Co-541_websize-3.jpg?fit=1600%2C1067&ssl=1" alt="Event venue" loading="lazy"/>
+        </div>
+        <div class="venue-info">
+          <h6 style="font-family:'Fraunces',serif;font-size:1.1rem;font-weight:600;color:var(--text);letter-spacing:0;text-transform:none;margin-bottom:0.5rem;">The Genoa Backyard</h6>
+          <p style="font-size:0.85rem;color:var(--text3);line-height:1.7;">A charming outdoor venue tucked in our mountain town. Patio deck, spacious lawn & a naturally beautiful backdrop. We help with catering, vendors & decorations.</p>
+          <div class="venue-stats">
+            <div class="v-s"><strong>150</strong><small>Outdoor</small></div>
+            <div class="v-s"><strong>50</strong><small>Indoor</small></div>
+          </div>
+          <a href="mailto:genoabackyard@gmail.com" class="btn-a" style="font-size:0.82rem;padding:0.7rem 1.6rem;margin-top:0.5rem;">Email Us to Book</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="section alt" id="reservation">
+  <div class="container-lg">
+    <div class="res-grid">
+      <div class="res-img reveal">
+        <img src="https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/20251010_175136.jpg?resize=1536%2C1152&ssl=1" alt="Cafe table" loading="lazy"/>
+      </div>
+      <div class="reveal reveal-d1">
+        <div class="tag">Reserve</div>
+        <h2 class="sec-title" style="margin-bottom:0.5rem;">Book Your <em>Table</em></h2>
+        <p class="sec-sub" style="margin-bottom:2rem;">Join us for brunch, coffee, or a special occasion — we'd love to have you.</p>
+        <div class="res-form-card">
+          <form id="resForm" onsubmit="submitRes(event)">
+            <div class="form-row">
+              <div class="form-group"><label>Full Name *</label><input type="text" id="rName" placeholder="Jane Smith" required/></div>
+              <div class="form-group"><label>Phone *</label><input type="tel" id="rPhone" placeholder="+1 (775) 000-0000" required/></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Date *</label><input type="date" id="rDate" required/></div>
+              <div class="form-group"><label>Time *</label>
+                <select id="rTime" required>
+                  <option value="">Select time</option>
+                  <option>08:00 AM</option><option>08:30 AM</option><option>09:00 AM</option>
+                  <option>09:30 AM</option><option>10:00 AM</option><option>10:30 AM</option>
+                  <option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option>
+                  <option>12:30 PM</option><option>01:00 PM</option><option>02:00 PM</option>
+                  <option>03:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Guests *</label>
+                <select id="rGuests" required>
+                  <option value="">Select</option>
+                  <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option>
+                  <option>4 Guests</option><option>5 Guests</option><option>6 Guests</option>
+                  <option>7–10 Guests</option><option>10+ Guests</option>
+                </select>
+              </div>
+              <div class="form-group"><label>Occasion</label>
+                <select id="rOccasion">
+                  <option>Casual Brunch</option><option>Birthday</option><option>Anniversary</option>
+                  <option>Business Meeting</option><option>Date Night</option><option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group"><label>Special Requests</label>
+              <textarea id="rNotes" rows="3" placeholder="Dietary needs, special setup, celebrations..."></textarea>
+            </div>
+            <button type="submit" class="btn-a" style="width:100%;justify-content:center;">
+              📱 Confirm via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container-lg">
+    <div class="section-head reveal">
+      <div class="tag">Testimonials</div>
+      <h2 class="sec-title">What the <em>Hive</em> Says</h2>
+    </div>
+    <div class="testi-wrap reveal">
+      <div class="testi-track" id="testiTrack"></div>
+    </div>
+    <div class="testi-nav">
+      <button onclick="prevT()">←</button>
+      <div class="testi-dots" id="testiDots"></div>
+      <button onclick="nextT()">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="section alt" id="location">
+  <div class="container-lg">
+    <div class="loc-grid">
+      <div class="reveal">
+        <div class="tag">Find Us</div>
+        <h2 class="sec-title">Come Say <em>Hello!</em></h2>
+        <div class="loc-items">
+          <div class="loc-item"><div class="loc-icon">📍</div><div><h6>Address</h6><p>2285 Main St, Genoa, NV 89411, United States</p></div></div>
+          <div class="loc-item"><div class="loc-icon">📞</div><div><h6>Phone</h6><p>(775) 215-0245</p></div></div>
+          <div class="loc-item"><div class="loc-icon">🕗</div><div><h6>Hours</h6><p>Open Every Morning <br>at 08:00<br>7 Days a Week</p></div></div>
+          <div class="loc-item"><div class="loc-icon">✉️</div><div><h6>Events Email</h6><p>genoabackyard@gmail.com</p></div></div>
+        </div>
+        <div class="socials">
+          <a href="#" class="soc-link" title="Instagram">📷</a>
+          <a href="#" class="soc-link" title="Facebook">👥</a>
+          <a href="tel:7752150245" class="soc-link" title="Call">📞</a>
+          <a href="mailto:genoabackyard@gmail.com" class="soc-link" title="Email">✉️</a>
+        </div>
+      </div>
+      <div class="map-wrap reveal reveal-d1">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3274.152076215394!2d-119.85070174912403!3d39.00268616775617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8099993d72ffefb3%3A0xdd544e9230ed275!2sFlutter%20and%20Buzz%20Cafe!5e1!3m2!1sen!2sin!4v1775788943691!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container-lg">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Flutter <span>&</span> Buzz</div>
+        <p class="foot-tagline">Bold Coffee. Embracing Space. Heartwarming Connections. Open every morning in the heart of Genoa, NV.</p>
+        <div class="socials" style="margin-top:1.5rem;">
+          <a href="#" class="soc-link">📷</a>
+          <a href="#" class="soc-link">👥</a>
+          <a href="tel:7752150245" class="soc-link">📞</a>
+        </div>
+      </div>
+      <div>
+        <h6>Navigate</h6>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Services</h6>
+        <ul>
+          <li><a href="#reservation">Table Booking</a></li>
+          <li><a href="#events">Private Events</a></li>
+          <li><a href="#events">Charcuterie Boards</a></li>
+          <li><a href="#location">Find Us</a></li>
+        </ul>
+      </div>
+      <div class="foot-contact">
+        <h6>Contact</h6>
+        <p>Genoa, Nevada<br/>Open Daily from 08:00<br/>(775) 215-0245<br/>genoabackyard@gmail.com</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Flutter & Buzz. All rights reserved.</span>
+      <span>Made with ☕ in Genoa, NV</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay" onclick="toggleCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <h5>Your Order 🛒</h5>
+    <button class="drawer-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody">
+    <div class="cart-empty-msg"><span class="big-icon">🛒</span><p>Your basket is empty</p></div>
+  </div>
+  <div class="drawer-foot" id="drawerFoot" style="display:none">
+    <div class="drawer-total"><span>Total</span><strong id="drawerTotal">$0.00</strong></div>
+    <textarea class="drawer-notes" id="orderNotes" rows="2" placeholder="Special instructions, allergies..."></textarea>
+    <button class="wa-btn" onclick="sendWA()">📱 Send Order via WhatsApp</button>
+    <button class="clr-btn" onclick="clearCart()">Clear Cart</button>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" onclick="closeLB()">✕</button>
+  <button class="lb-arrow lb-prev" onclick="lbNav(-1)">←</button>
+  <img id="lbImg" src="" alt=""/>
+  <button class="lb-arrow lb-next" onclick="lbNav(1)">→</button>
+  <div class="lb-caption" id="lbCaption"></div>
+</div>
+
+<!-- TOAST STACK -->
+<div class="toast-stack" id="toastStack"></div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
