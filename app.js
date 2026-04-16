@@ -56,7 +56,7 @@ const menuData = {
   espresso: {
     label: 'Espresso',
     items: [
-      { name: 'Single Espresso', price: 3, desc: 'Pure, bold, perfectly pulled shot of Purity Coffee.', img: 'https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=500&q=75' },
+      { name: 'Single Espresso', price: 3, desc: 'Pure, bold, perfectly pulled shot of Purity Coffee.', img: 'https://scontent.fpnq13-4.fna.fbcdn.net/v/t39.30808-6/557783390_1290947216375293_7169573347420244573_n.jpg?stp=dst-jpg_s206x206_tt6&_nc_cat=106&ccb=1-7&_nc_sid=a934a8&_nc_ohc=n7q8PbQueYcQ7kNvwHwhWqE&_nc_oc=Adqo2fclWKxEtsDSN23Kcd9C0YxvcucM8x1CcIDOCDXog-Is52hNcUfhyOma5hiFD1h6z6qVkh4F6qrE2UdmX8sQ&_nc_zt=23&_nc_ht=scontent.fpnq13-4.fna&_nc_gid=kj6pfVhcROxn_JGRCi0emw&_nc_ss=7a3a8&oh=00_Af0zCCzYyjVK_ufJtfiBg5NIfVVEmn9LCkoCgMsHa6hLzw&oe=69E6CC8E' },
       { name: 'Double Espresso', price: 4, desc: 'Double the intensity. Double the richness.', img: 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500&q=75' },
       { name: 'Latte', price: 6, desc: 'Silky steamed milk with a double shot of espresso. Hot or iced.', img: 'https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=500&q=75' },
       { name: 'Cappuccino', price: 6, desc: 'Classic Italian — espresso crowned with velvety foam.', img: 'https://images.unsplash.com/photo-1534778101976-62847782c213?w=500&q=75' },
@@ -70,7 +70,7 @@ const menuData = {
       { name: 'Local Queen Bee', price: 10, desc: 'Espresso & local honey Americano topped with honey vanilla cold foam and ginger honey crystals.', img: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=75' },
       { name: 'Cocoon Anti-Inflammatory Latte', price: 8, desc: 'Espresso, almond milk, cardamom, nutmeg, cinnamon & real maple syrup.', img: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&q=75' },
       { name: "Jo's Loaded Protein Coffee", price: 10, desc: 'PB Fit protein whipped with real maple syrup, latte style. 16g protein!', img: 'https://images.unsplash.com/photo-1485808191679-5f86510bd652?w=500&q=75' },
-      { name: 'Golden Milk Latte', price: 7, desc: 'Espresso, steamed milk, maple syrup, turmeric, cinnamon, ginger & black pepper.', img: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=75' },
+      { name: 'Golden Milk Latte', price: 7, desc: 'Espresso, steamed milk, maple syrup, turmeric, cinnamon, ginger & black pepper.', img: 'https://scontent.fpnq13-6.fna.fbcdn.net/v/t39.30808-6/607181714_1360668456069835_8244794143223401780_n.jpg?stp=dst-jpg_s206x206_tt6&_nc_cat=104&ccb=1-7&_nc_sid=a934a8&_nc_ohc=SwIQwrUJDVwQ7kNvwFLLSHx&_nc_oc=AdozdYm1jvR8k_1z82r29X_CzAxqL1d7ll4et9-O9CxtM8FGhWpWypMzbcEnMyUhO1q1hajKTmx1U4LrsgrjkEUN&_nc_zt=23&_nc_ht=scontent.fpnq13-6.fna&_nc_gid=zd6JPbueSK8MjF2pgXHTfA&_nc_ss=7a3a8&oh=00_Af3dQF949fEnGVM-eyLN3nxmIAMYUjcg_8vV8x6wzDGayQ&oe=69E6A4B2' },
       { name: 'Salty Cowgirl', price: 7, desc: 'Iced espresso with white mocha and salted caramel topped with cherry cold foam.', img: 'https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=500&q=75' },
       { name: 'Bubbly Brew', price: 8, desc: 'Double shot iced espresso with vanilla, sparkling water & vanilla cold foam.', img: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?w=500&q=75' },
     ]
@@ -120,25 +120,21 @@ const menuData = {
 };
 
 // ── GALLERY DATA ───────────────────────────────────────────
+// ── GALLERY DATA ───────────────────────────────────────────
 const galData = [
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/20251010_175136.jpg?resize=1536%2C1152&ssl=1', cat: 'coffee', label: 'Fresh Pour', sub: 'Specialty Coffee', cls: 'tall' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/IMG_1071.jpeg?resize=1536%2C1047&ssl=1', cat: 'food', label: 'Bee Hive Waffle', sub: 'Signature Dish', cls: 'wide' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/12/IMG_1062-2.jpeg?fit=4032%2C3024&ssl=1', cat: 'space', label: 'The Hive', sub: 'Our Cafe', cls: '' },
-   { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/12/IMG_6030-2.jpg?fit=4032%2C3024&ssl=1', cat: 'space', label: 'The Hive', sub: 'Our Cafe', cls: 'wide' },
- { src: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80', cat: 'coffee', label: 'Latte Art', sub: 'Handcrafted', cls: '' },
+  { src: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80', cat: 'coffee', label: 'Fresh Pour', sub: 'Specialty Coffee', cls: 'tall' },
+  { src: 'https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=800&q=80', cat: 'food', label: 'Bee Hive Waffle', sub: 'Signature Dish', cls: 'wide' },
+  { src: 'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80', cat: 'space', label: 'The Hive', sub: 'Our Cafe', cls: '' },
+  { src: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80', cat: 'coffee', label: 'Latte Art', sub: 'Handcrafted', cls: '' },
   { src: 'https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=800&q=80', cat: 'space', label: 'Morning Light', sub: 'Cozy Corner', cls: 'tall' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/12/Molly-Noah-Alley-Rose-Co-541_websize-3.jpg?fit=1600%2C1067&ssl=1', cat: 'events', label: 'Private Events', sub: 'Genoa Backyard', cls: 'wide' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/12/Molly-Noah-Alley-Rose-Co-363_websize-3.jpg?fit=1600%2C1121&ssl=1', cat: 'events', label: 'Private Events', sub: 'Genoa Backyard', cls: 'tall' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/12/Molly-Noah-Alley-Rose-Co-517_websize-3.jpg?fit=1600%2C1067&ssl=1', cat: 'events', label: 'Private Events', sub: 'Genoa Backyard', cls: '' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/12/Molly-Noah-Alley-Rose-Co-541_websize-3.jpg?fit=1600%2C1067&ssl=1', cat: 'events', label: 'Private Events', sub: 'Genoa Backyard', cls: 'tall' },
+  { src: 'https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=800&q=80', cat: 'events', label: 'Private Events', sub: 'Genoa Backyard', cls: 'wide' },
   { src: 'https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=800&q=80', cat: 'food', label: 'Avocado Toast', sub: 'Brunch Favourite', cls: '' },
   { src: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?w=800&q=80', cat: 'food', label: 'Gourmet Grinder', sub: 'Lunch Special', cls: '' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/sweet-hive-rotated.jpg?w=922&ssl=1', cat: 'cocktails', label: 'Craft Cocktails', sub: 'Flutter Martini', cls: '' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/Purity-coffee-.jpg?w=893&ssl=1', cat: 'cocktails', label: 'Mimosa Bar', sub: 'Weekend Brunch', cls: '' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/Pastel-Minimalist-Summer-Photo-Collage-Instagram-Story-1-edited.png?w=1080&ssl=1', cat: 'coffee', label: 'Coffee Bar', sub: 'Our Workspace', cls: 'wide' },
-  { src: 'https://i0.wp.com/flutterandbuzz.cafe/wp-content/uploads/2025/10/Tezza_2025_11_18_110541858-2.jpg?resize=1519%2C1536&ssl=1', cat: 'coffee', label: 'Golden Milk Latte', sub: 'Specialty Drink', cls: '' },
+  { src: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&q=80', cat: 'cocktails', label: 'Craft Cocktails', sub: 'Flutter Martini', cls: '' },
+  { src: 'https://images.unsplash.com/photo-1560512823-829485b8bf24?w=800&q=80', cat: 'cocktails', label: 'Mimosa Bar', sub: 'Weekend Brunch', cls: '' },
+  { src: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80', cat: 'coffee', label: 'Coffee Bar', sub: 'Our Workspace', cls: 'wide' },
+  { src: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800&q=80', cat: 'coffee', label: 'Golden Milk Latte', sub: 'Specialty Drink', cls: '' },
 ];
-
 // ── SPECIALS DATA ──────────────────────────────────────────
 const specialsData = [
   { tag: 'Chef\'s Special', name: 'The Canadian Cowboy', desc: 'Fluffy eggs, savory Canadian bacon and gooey melted cheddar nestled in a perfectly toasted cheddar cheese bagel. An irresistible start to your day!', price: '$16', img: 'https://images.unsplash.com/photo-1550507992-eb63ffee0847?w=600&q=80' },
